@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YouTube 2</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="logo">▶ <span>YouTube 2</span></div>
+      <label class="search-wrap">
+        <input id="search" type="text" placeholder="Найти видео" />
+      </label>
+      <button class="upload">Загрузить</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>Сделано: YouTube 2</h1>
+        <p>Мини-версия видеоплатформы с поиском и карточками роликов.</p>
+      </section>
+
+      <section>
+        <h2>Рекомендации</h2>
+        <div id="grid" class="video-grid"></div>
+      </section>
+    </main>
+
+    <template id="card-template">
+      <article class="card">
+        <div class="thumb"></div>
+        <h3 class="title"></h3>
+        <p class="meta"></p>
+      </article>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
